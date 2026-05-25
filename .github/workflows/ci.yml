@@ -1,0 +1,10 @@
+name: Main CI Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  call-reusable-workflow:
+    uses: ./.github/workflows/reusable-build-push.yml
